@@ -1,4 +1,4 @@
 # Demo
 Practicing github
 <br>
-Author: Vedant Raut.
+Author: Vedant Bhagwanta Raut.
